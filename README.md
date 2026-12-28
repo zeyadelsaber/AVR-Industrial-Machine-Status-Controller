@@ -34,7 +34,7 @@ The project demonstrates modular firmware architecture, interrupt-driven timekee
 ## Finite-State Machine
 ### FSM State Transition Diagram
 
-![Industrial Machine FSM](Simulation/FSM_Diagram_Updated.png)
+![Industrial Machine FSM](Simulation/FSM_Diagram.png)
 
 | State | Output |
 |---|---|
