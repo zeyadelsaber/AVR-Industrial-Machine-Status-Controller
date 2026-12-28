@@ -32,7 +32,9 @@ The project demonstrates modular firmware architecture, interrupt-driven timekee
 | SERV | Common data types and utilities |
 
 ## Finite-State Machine
+### FSM State Transition Diagram
 
+![Industrial Machine FSM](Simulation/FSM_Diagram.png)
 | State | Output |
 |---|---|
 | IDLE | All machine status LEDs OFF |
