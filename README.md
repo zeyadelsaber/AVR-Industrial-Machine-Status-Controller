@@ -102,6 +102,6 @@ This project is an educational firmware implementation, not a certified industri
 
 ## Author
 
-**Zeyad El Saber**
+**Zeyad Elsaber**
 
 Mechatronics Engineering | Embedded Firmware Development
